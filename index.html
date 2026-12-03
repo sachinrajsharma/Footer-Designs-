@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Footer Designs — Free HTML &amp; CSS Footer Templates</title>
+  <meta name="description" content="Five free, dependency-free, responsive HTML and CSS website footer designs. MIT licensed." />
+  <style>
+    :root { --bg:#0b1020; --card:#131a2e; --border:#243050; --text:#e8ecf6; --muted:#9aa6c4; --accent:#7c8cff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+    a { color: inherit; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 1.5rem; }
+    header { padding: 5rem 0 3rem; text-align: center; }
+    header h1 { font-size: clamp(2rem, 5vw, 3.25rem); letter-spacing: -0.02em; }
+    header p { color: var(--muted); max-width: 40rem; margin: 1rem auto 1.75rem; }
+    .btn { display: inline-block; padding: .7rem 1.4rem; border-radius: 999px; background: var(--accent); color: #0b1020; font-weight: 600; text-decoration: none; }
+    .btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--border); margin-left: .5rem; }
+    .btn:focus-visible, .card a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; padding-bottom: 4rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+    .card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: bottom; display: block; border-bottom: 1px solid var(--border); }
+    .card div { padding: 1.1rem 1.25rem 1.3rem; }
+    .card small { color: var(--accent); font-weight: 600; letter-spacing: .08em; }
+    .card h2 { font-size: 1.1rem; margin: .2rem 0 .4rem; }
+    .card p { color: var(--muted); font-size: .92rem; margin-bottom: .9rem; }
+    .card a { font-weight: 600; text-decoration: none; color: var(--accent); }
+    .card a:hover { text-decoration: underline; }
+    footer { border-top: 1px solid var(--border); padding: 2rem 0; text-align: center; color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <h1>Footer Designs</h1>
+    <p>Five free, responsive, dependency-free HTML &amp; CSS footers. Copy two files, tweak a few CSS variables, ship.</p>
+    <a class="btn" href="https://github.com/sachinrajsharma/Footer-Designs-">View on GitHub</a>
+    <a class="btn ghost" href="docs/CUSTOMIZATION.md">Customisation guide</a>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+      <article class="card">
+        <img src="docs/screenshots/01-glassmorphic-card.png" alt="Floating glassmorphic card footer" loading="lazy" />
+        <div><small>01</small><h2>Floating Glassmorphic Card</h2><p>Frosted-glass card with an ambient gradient glow.</p><a href="footers/01-glassmorphic-card/">Live preview →</a></div>
+      </article>
+      <article class="card">
+        <img src="docs/screenshots/02-editorial-typography.png" alt="Editorial typography footer" loading="lazy" />
+        <div><small>02</small><h2>Massive Editorial Typography</h2><p>Bold agency-style layout with a big call to action.</p><a href="footers/02-editorial-typography/">Live preview →</a></div>
+      </article>
+      <article class="card">
+        <img src="docs/screenshots/03-saas-newsletter-hub.png" alt="SaaS and newsletter hub footer" loading="lazy" />
+        <div><small>03</small><h2>SaaS &amp; Newsletter Hub</h2><p>Newsletter banner plus a five-column link directory.</p><a href="footers/03-saas-newsletter-hub/">Live preview →</a></div>
+      </article>
+      <article class="card">
+        <img src="docs/screenshots/04-kinetic-wave.png" alt="Kinetic wave footer" loading="lazy" />
+        <div><small>04</small><h2>Kinetic Wave &amp; Organic Curve</h2><p>Animated SVG wave divider, reduced-motion aware.</p><a href="footers/04-kinetic-wave/">Live preview →</a></div>
+      </article>
+      <article class="card">
+        <img src="docs/screenshots/05-bento-grid.png" alt="Bento grid modular footer" loading="lazy" />
+        <div><small>05</small><h2>Bento-Grid Modular</h2><p>Modular tiles on a 12-column grid.</p><a href="footers/05-bento-grid/">Live preview →</a></div>
+      </article>
+    </div>
+  </main>
+
+  <footer><div class="wrap">MIT licensed · Free for personal and commercial use</div></footer>
+</body>
+</html>

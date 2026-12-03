@@ -1,0 +1,311 @@
+/* =========================================
+   CUSTOMIZABLE VARIABLES (Edit these first!)
+   ========================================= */
+:root {
+  --bg-page: #f3f4f6;
+  --tile-bg: #ffffff;
+  --tile-border: #e5e7eb;
+  --tile-hover-border: #cbd5e1;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --accent-bg: #111827;
+  --accent-text: #ffffff;
+  --accent-highlight: #f97316;
+  --tile-radius: 22px;
+  --grid-gap: 1rem;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.demo-content {
+  padding: 5rem 1.5rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+/* =========================================
+   FOOTER 05 STYLES
+   ========================================= */
+.bento-footer {
+  padding: 2rem 1.5rem 2.5rem;
+}
+
+.bento-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--grid-gap);
+}
+
+/* Base Tile Styling */
+.bento-tile {
+  background-color: var(--tile-bg);
+  border: 1px solid var(--tile-border);
+  border-radius: var(--tile-radius);
+  padding: 1.75rem;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.bento-tile:hover {
+  border-color: var(--tile-hover-border);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Tile 1: Brand */
+.tile-brand {
+  grid-column: span 5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.bento-brand-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.bento-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background-color: var(--accent-highlight);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bento-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.bento-tagline {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.bento-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background-color: var(--bg-page);
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  width: fit-content;
+}
+
+.ping-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #22c55e;
+}
+
+/* Tile 2: Navigation */
+.tile-links {
+  grid-column: span 4;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.bento-col h3 {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.bento-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.bento-col a {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.bento-col a:hover {
+  color: var(--accent-highlight);
+}
+
+/* Tile 3: Highlight CTA */
+.tile-cta {
+  grid-column: span 3;
+  background-color: var(--accent-bg);
+  color: var(--accent-text);
+  border-color: var(--accent-bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.cta-eyebrow {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-highlight);
+  font-weight: 700;
+}
+
+.tile-cta h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.tile-cta p {
+  font-size: 0.88rem;
+  color: #9ca3af;
+  line-height: 1.5;
+}
+
+.bento-btn {
+  display: inline-block;
+  text-align: center;
+  background-color: #ffffff;
+  color: #111827;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 0.75rem 1.15rem;
+  border-radius: 12px;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.bento-btn:hover {
+  background-color: var(--accent-highlight);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Tile 4: Social Chips */
+.tile-socials {
+  grid-column: span 5;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.65rem;
+  padding: 1.15rem;
+}
+
+.social-chip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.social-chip:hover {
+  background-color: var(--text-primary);
+  color: #ffffff;
+}
+
+.chip-arrow {
+  transition: transform 0.2s ease;
+}
+
+.social-chip:hover .chip-arrow {
+  transform: translate(2px, -2px);
+}
+
+/* Tile 5: Legal Strip */
+.tile-legal {
+  grid-column: span 7;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.75rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.legal-items {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.legal-items a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.legal-items a:hover {
+  color: var(--text-primary);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 960px) {
+  .tile-brand {
+    grid-column: span 12;
+  }
+
+  .tile-links {
+    grid-column: span 6;
+  }
+
+  .tile-cta {
+    grid-column: span 6;
+  }
+
+  .tile-socials,
+  .tile-legal {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 600px) {
+  .tile-links,
+  .tile-cta {
+    grid-column: span 12;
+  }
+
+  .tile-legal {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
